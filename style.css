@@ -1,0 +1,119 @@
+/* input{
+    height: 50px;
+    width: 200px;
+    color: azure;
+    background-color: aqua;
+}
+input:hover{
+    background-color: black;
+    color: white;
+    display: -moz-popup;
+    
+}
+input:focus{
+    background-color: blue;
+    color: darkmagenta;
+    font-size: 20px;
+    font-display: swap;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+button{
+    color: aquamarine;
+ border: navajowhite;
+    background-color: blue;
+}
+button:hover{
+    background-color: crimson;
+    color: bisque;
+    cursor:crosshair;
+
+}
+button:active{
+    background-color: gold;
+    color: silver;
+    cursor: progress;
+}
+div{
+    background-color: dimgray;
+    color: greenyellow;
+width: 200px;
+    min-height: 10px;
+    max-height: 200px;
+
+    text-align: justify;
+  border-radius: 100px;
+  overflow: hidden;
+    
+    border-style: ridge dotted double  dashed;
+    border-color: green yellow blue red;
+    border-width: 2px 4px 8px 10px;
+}
+img{
+    border-radius: 50% 10% 10% 10% ;
+    height: 300PX;
+    width: 300PX;
+    border-color: darkred;
+    border-style: ridge;
+    border-width: 4px; */
+
+    
+
+/* 
+}
+img:hover{
+        box-shadow: 50px 50px 50px  grey;
+
+} */
+.main{
+    display: inline;
+}
+ .e-com{
+height: 400px;
+width: 200px;
+border: 2px gray double;
+text-align: center;
+padding-top: 10px;
+padding-bottom: 10px;
+display: inline-block;
+margin-top: 10px;
+border-radius: 20px;
+background-color: rgb(187, 185, 195);
+ }
+ .e-com>button{
+    border:2px grey double ;
+    border-radius: 20px;
+ }
+ .e-com>img{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    border-color: aliceblue;
+    border-style: ridge;
+ }
+.e-com>button:hover{
+    background-color: rgba(5, 169, 29, 0.749);
+    color: white;
+    cursor: pointer;
+    transform: scale(1.2);
+    transition: all 0.8s ease-in-out;
+}
+.e-com>img:hover{
+
+    transform: scale(1.2);
+    transition: all 0.8s ease-in-out;
+}
+.e-com:hover{
+    color: rgb(84, 80, 80);
+    font-size: 15px;
+    transform: scale(1);
+    box-shadow: 10px 10px 10px  grey;
+    transition: all 0.8s ease-in-out;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+iframe{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    border-color: aliceblue;
+    border-style: ridge;
+ }
